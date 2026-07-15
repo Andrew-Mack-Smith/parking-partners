@@ -6,6 +6,11 @@ node_modules/
 dist/
 web-build/
 expo-env.d.ts
+ios/
+android/
+
+# Supabase CLI
+.supabase/
 
 # Native
 *.orig.*
